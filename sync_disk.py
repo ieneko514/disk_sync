@@ -31,8 +31,7 @@ class DiskSync(QLabel):
     self.__thread.commandError.connect(self.__do_error)
     self.__thread.commandLaunchError.connect(self.__do_cmd_no_launch)
 
-    self.__spinner = QProgressBar()
-    self.__spinner.setMaximum(0)
+    self.__spinner = QProgressBar(maximum=0)
     self.__container = QWidget()
     self.__label = QLabel('🥁 Syncing disk…')
     self.__layout = QVBoxLayout()
